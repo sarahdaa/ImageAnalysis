@@ -1,4 +1,4 @@
-# Image Analysis – DTU Fall 2024
+# Image Analysis Course
 
 This repository contains some projects and assignments from the **Image Analysis** course at DTU in Fall 2024.  
 The work covers both theoretical concepts and practical implementations in image processing, analysis, and some machine learning.
