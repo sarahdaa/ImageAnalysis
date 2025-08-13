@@ -26,4 +26,5 @@ Implementation and testing of various image filtering techniques, including Gaus
 
 ## Running the code
 Change to the correct paths.
+Unzip data.
 Run each folder’s code independently. 
